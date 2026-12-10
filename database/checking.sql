@@ -1,0 +1,1 @@
+SELECT close_player_auction(1);
