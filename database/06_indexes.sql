@@ -49,3 +49,18 @@ ON player_purchases(auction_team_id);
 -- Audit history
 CREATE INDEX idx_audit_created
 ON audit_logs(created_at DESC);
+-- Indexes for common queries
+CREATE INDEX idx_poll_teams_poll
+    ON poll_teams(poll_id);
+
+CREATE INDEX idx_poll_players_team
+    ON poll_players(poll_team_id);
+
+CREATE INDEX idx_poll_bids_player
+    ON poll_bids(poll_player_id);
+
+CREATE INDEX idx_poll_bids_user
+    ON poll_bids(bidder_user_id);
+
+CREATE INDEX idx_poll_bids_time
+    ON poll_bids(bid_time);
